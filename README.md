@@ -85,11 +85,3 @@ Outputs are saved in **`experiments/output/`**. Rerunning overwrites matching fi
 | `utils/calibration.py` | Calibrate Hull–White and estimate correlations |
 | `utils/model.py` | Rate model, bond prices, quanto drift |
 | `utils/simulator.py` | Simulate paths and apply knock-out |
-
-## Notes
-
-- Use `--help` on any script to see its options.
-- Rates use exact Gaussian transitions; barriers are checked quarterly. In the report, use “time steps,” not “Euler steps.”
-- Convergence uses N = 1,000, 3,000, 10,000, 30,000, 100,000. Its confidence interval is for the mean across 20 runs.
-- Equity Gamma keeps the original reference spot (6107.37) and strike fixed.
-- Existing report outputs were retained during cleanup. Rerun analyses to refresh them; older rate-path plots used Euler transitions.
