@@ -1,0 +1,23 @@
+market_data:
+  valuation_date: '2026-11-30'
+  q: 0.02434
+  sigma_s: 0.1952
+  sigma_x: 0.07212
+  correlation_window:
+    start: '2023-11-30'
+    end: '2026-11-30'
+  swaption_file: USD_SOFR_ATM_Swaption_NormalVol_Mid.xlsx
+  swaption_expiries:
+    - 6M
+    - 1Y
+    - 2Y
+    - 3Y
+  swaption_tenors:
+    - 1Y
+    - 2Y
+    - 3Y
+
+simulation:
+  n_paths: 1000000
+  steps_per_observation: 30
+  seed: 42

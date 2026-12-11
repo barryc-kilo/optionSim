@@ -1,0 +1,7 @@
+numpy
+scipy
+openpyxl
+PyYAML
+QuantLib
+pandas
+matplotlib

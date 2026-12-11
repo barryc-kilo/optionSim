@@ -1,0 +1,24 @@
+\paragraph{Equity Gamma.}
+Figure~\ref{fig:equity-gamma} compares the hybrid product with an otherwise
+identical quanto put without knock-out. We vary the current equity spot while
+keeping the contractual reference level, strike, initial curves and calibrated
+parameters fixed. The experiment uses 1,000,000 rate paths, seed 42,
+and 30 steps per quarter. Independent equity shocks are integrated out
+analytically to obtain a smooth conditional Monte Carlo gamma estimate.
+At $S=S_{\mathrm{ref}}$, the hybrid and no-KO gammas are
+0.004006 and 0.027078 USD per index point squared,
+respectively. Their ratio is 14.79\%, compared with an
+unconditional survival probability of 14.79\%.
+The near-flat ratio is consistent with the small calibrated equity--rate
+correlation, $\rho_{S,r}=-0.0080$; this relationship need not hold under
+stronger dependence. These results describe inception-date convexity and do
+not establish the behaviour close to a future fixing.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/equity_gamma.png}
+\caption{Equity gamma with and without rate knock-out, and their ratio.
+The reference index is fixed at 6107.37. Shading represents pointwise
+95\% Monte Carlo confidence intervals, conditional on model inputs.}
+\label{fig:equity-gamma}
+\end{figure}
